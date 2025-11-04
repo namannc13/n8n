@@ -722,12 +722,12 @@
 				const selectedValues = [];
 				const checkboxes = input.querySelectorAll('.multiselect-checkbox');
 
-				checkboxes.forEach((checkbox) => {
+				checkboxes.forEach((checkbox, index) => {
 					if (checkbox.checked) {
 						const value = checkbox.value;
 						if (value) {
 							selectedValues.push(value);
-						}else{
+						} else {
 							const label = input.querySelectorAll('label')[index];
 							selectedValues.push(label.textContent.trim()); 
 						}
